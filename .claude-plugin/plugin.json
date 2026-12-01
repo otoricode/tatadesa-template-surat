@@ -1,0 +1,17 @@
+{
+  "name": "tatadesa-template-surat",
+  "displayName": "TataDesa Template Surat",
+  "version": "1.0.0",
+  "description": "Ubah scan/PDF surat desa menjadi file JSON impor Template Surat di aplikasi TataDesa (offline): variabel, konten HTML, fieldConfig Warga, dan generator.",
+  "author": {
+    "name": "Otoricode"
+  },
+  "keywords": [
+    "tatadesa",
+    "template-surat",
+    "desa",
+    "indonesia"
+  ],
+  "homepage": "https://github.com/otoricode/tatadesa-template-surat",
+  "repository": "https://github.com/otoricode/tatadesa-template-surat"
+}
