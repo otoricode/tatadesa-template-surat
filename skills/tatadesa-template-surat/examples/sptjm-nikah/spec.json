@@ -1,0 +1,34 @@
+{
+  "kode": "SPTJM Nikah",
+  "judul": "Surat Pernyataan Tanggung Jawab Mutlak (SPTJM) Nikah",
+  "deskripsi": "Surat pernyataan tanggung jawab mutlak calon suami, calon istri, dan wali nikah atas kebenaran data dan berkas pendaftaran nikah di KUA",
+  "kop": null,
+  "format_nomor": "resmi",
+  "variabel": [
+    {
+      "nama": "CalonSuami",
+      "label": "Data Calon Suami",
+      "tipe": "WARGA",
+      "placeholder": "Pilih warga calon suami atau isi manual"
+    },
+    {
+      "nama": "CalonIstri",
+      "label": "Data Calon Istri",
+      "tipe": "WARGA",
+      "placeholder": "Pilih warga calon istri atau isi manual"
+    },
+    {
+      "nama": "WaliNikah",
+      "label": "Data Wali Nikah",
+      "tipe": "WARGA",
+      "placeholder": "Pilih warga wali nikah atau isi manual"
+    },
+    {
+      "nama": "TanggalSurat",
+      "label": "Tanggal Surat",
+      "tipe": "TANGGAL",
+      "placeholder": "Tanggal pernyataan dibuat"
+    }
+  ],
+  "konten_file": "konten.html"
+}
