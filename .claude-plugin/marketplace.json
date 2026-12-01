@@ -1,0 +1,14 @@
+{
+  "name": "otoricode",
+  "owner": {
+    "name": "Otoricode"
+  },
+  "description": "Plugin Claude Code dari Otoricode",
+  "plugins": [
+    {
+      "name": "tatadesa-template-surat",
+      "source": "./",
+      "description": "Ubah scan/PDF surat desa menjadi file JSON impor Template Surat aplikasi TataDesa"
+    }
+  ]
+}
